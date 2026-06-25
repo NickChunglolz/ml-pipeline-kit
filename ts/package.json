@@ -1,0 +1,20 @@
+{
+  "name": "ml-pipeline-kit",
+  "version": "0.1.0",
+  "description": "Zero-dep LightGBM-JSON inference. Pair with python/train_lgb.py.",
+  "type": "module",
+  "main": "src/model.ts",
+  "exports": {
+    ".": "./src/model.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "engines": {
+    "bun": ">=1.0",
+    "node": ">=20"
+  }
+}

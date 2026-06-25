@@ -1,0 +1,11 @@
+data/
+/tmp/
+*.csv
+*.model.json
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+target/
+Cargo.lock
+bun.lockb
